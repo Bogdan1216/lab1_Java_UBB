@@ -11,7 +11,7 @@ import java.util.Scanner;
 
 
 public class ConsoleView {
-    private static final double THRESHOLD = 10000.0;
+    private static final double THRESHOLD = 1000.0;
 
     private final VehicleController controller;
     private final Scanner scanner =  new Scanner(System.in);
@@ -39,7 +39,8 @@ public class ConsoleView {
                         break;
                     case 4:
                         printVehicles("Vehicles with repair cost > " + THRESHOLD + " RON", controller.getVehiclesWithCostAbove(THRESHOLD));
-                    case 5:
+                        break;
+                    case 0:
                         running = false;
                         break;
                     default:
@@ -59,7 +60,7 @@ public class ConsoleView {
         System.out.println("Repair Shop Management System");
         System.out.println("1. Add Vehicle");
         System.out.println("2. Remove Vehicle");
-        System.out.println("3. Show all Vehicels");
+        System.out.println("3. Show all Vehicles");
         System.out.println("4. Show vehicles with repair cost > " + THRESHOLD + " RON");
         System.out.println("0. Exit");
     }

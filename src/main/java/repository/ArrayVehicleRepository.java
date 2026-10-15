@@ -19,11 +19,14 @@ public class ArrayVehicleRepository implements VehicleRepository {
 
     @Override
     public void add(Vehicle vehicle) throws RepositoryException {
-        if(vehicle == null){
+        if (vehicle == null) {
             throw new RepositoryException("Vehicle cannot be null");
         }
         if (size == vehicles.length) {
             throw new RepositoryException("Repository is full");
+        }
+        if (indexOf(vehicle.getId()) != -1) {
+            throw new RepositoryException("A vehicle with id " + vehicle.getId() + " already exists.");
         }
         vehicles[size++] = vehicle;
     }
