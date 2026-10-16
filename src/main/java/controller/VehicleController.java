@@ -22,8 +22,10 @@ public class VehicleController {
     }
 
     public Vehicle[] getAllVehicles(){
+
         return repository.getAll();
     }
+
 
     public Vehicle[] getVehiclesWithCostAbove(double threshold) {
         Vehicle[] all = repository.getAll();
