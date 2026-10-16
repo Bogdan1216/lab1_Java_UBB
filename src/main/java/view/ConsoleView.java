@@ -133,11 +133,11 @@ public class ConsoleView {
     public void loadSampleData() {
         try {
             controller.addVehicle(new Car(1, "Dacia Logan", 800, 4));
-            controller.addVehicle(new Car(2, "BMW 320d", 2500, 4));
-            controller.addVehicle(new Truck(3, "Volvo FH", 5400.50, 18));
-            controller.addVehicle(new Truck(4, "MAN TGL", 1000, 7.5));
-            controller.addVehicle(new Motorcycle(5, "Yamaha MT-07", 1200, 689));
-            controller.addVehicle(new Motorcycle(6, "Honda CB125", 450, 125));
+            controller.addVehicle(new Car(2, "BMW", 2500, 4));
+            controller.addVehicle(new Truck(3, "Volvo", 5400.50, 18));
+            controller.addVehicle(new Truck(4, "MAN", 1000, 7.5));
+            controller.addVehicle(new Motorcycle(5, "Yamaha", 1200, 700));
+            controller.addVehicle(new Motorcycle(6, "Honda", 450, 125));
         } catch (RepositoryException e) {
             System.out.println("Error while loading test data: " + e.getMessage());
         }

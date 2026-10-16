@@ -15,21 +15,25 @@ public class Car implements Vehicle {
 
     @Override
     public int getId(){
+
         return id;
     }
 
     @Override
     public String getBrand() {
+
         return brand;
     }
 
     @Override
     public double getRepairCost() {
+
         return repairCost;
     }
 
     @Override
-    public boolean costsMoreThan(double threshold) {
+    public boolean costsMoreThan(double threshold)
+    {
         return repairCost > threshold;
     }
 

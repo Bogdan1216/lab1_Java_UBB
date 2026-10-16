@@ -7,6 +7,7 @@ import repository.VehicleRepository;
 public class VehicleController {
     private VehicleRepository repository;
 
+    //constructor
     public VehicleController(VehicleRepository repository){
         this.repository = repository;
 
