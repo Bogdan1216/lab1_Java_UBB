@@ -54,6 +54,7 @@ public class ArrayVehicleRepository implements VehicleRepository {
 
     @Override
     public int size() {
+
         return size;
     }
 
