@@ -30,8 +30,7 @@ public class Truck implements Vehicle{
         return repairCost;
     }
     @Override
-    public boolean costsMoreThan(double threshold)
-    {
+    public boolean costsMoreThan(double threshold) {
         return repairCost > threshold;
     }
 
